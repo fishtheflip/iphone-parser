@@ -1,0 +1,19 @@
+{
+  "name": "Continue to next feed post",
+  "step_delay_seconds": 1,
+  "steps": [
+    {
+      "action": "scroll",
+      "direction": "down",
+      "amount": 0.55
+    },
+    {
+      "action": "wait",
+      "seconds": 0.8
+    },
+    {
+      "action": "screenshot",
+      "path": "../screenshots/next-post.png"
+    }
+  ]
+}

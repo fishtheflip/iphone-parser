@@ -1,0 +1,31 @@
+{
+  "name": "Open search field example",
+  "step_delay_seconds": 1.5,
+  "steps": [
+    {
+      "action": "screenshot",
+      "path": "screenshots/01-before.png"
+    },
+    {
+      "action": "tap",
+      "x": 0.5,
+      "y": 0.92
+    },
+    {
+      "action": "wait",
+      "seconds": 0.5
+    },
+    {
+      "action": "type",
+      "text": "test"
+    },
+    {
+      "action": "key",
+      "key": "return"
+    },
+    {
+      "action": "screenshot",
+      "path": "screenshots/02-after.png"
+    }
+  ]
+}

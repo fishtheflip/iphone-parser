@@ -1,0 +1,19 @@
+{
+  "name": "Like current visible post",
+  "step_delay_seconds": 0.8,
+  "steps": [
+    {
+      "action": "tap",
+      "x": 0.205,
+      "y": 0.884
+    },
+    {
+      "action": "wait",
+      "seconds": 0.7
+    },
+    {
+      "action": "screenshot",
+      "path": "../screenshots/liked-current-post.png"
+    }
+  ]
+}

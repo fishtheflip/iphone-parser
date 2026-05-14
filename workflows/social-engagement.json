@@ -1,0 +1,69 @@
+{
+  "name": "Social engagement workflow draft",
+  "step_delay_seconds": 1.5,
+  "limits": {
+    "max_feed_posts": 20,
+    "profile_likes_per_user": 10,
+    "comment_text": "+++",
+    "stop_on_captcha": true,
+    "stop_on_login_required": true,
+    "stop_on_unusual_activity_warning": true
+  },
+  "startup_steps": [
+    {
+      "action": "screenshot",
+      "path": "screenshots/startup.png"
+    },
+    {
+      "action": "passcode",
+      "env": "PHONE_PASSCODE",
+      "delay": 0.15
+    },
+    {
+      "action": "wait",
+      "seconds": 1
+    }
+  ],
+  "algorithm": [
+    "Look at the current feed post.",
+    "If the heart is red, scroll to the next feed post.",
+    "If the heart is not red, like the current post.",
+    "Open the author profile.",
+    "If the profile is not followed, tap Follow.",
+    "Open the first profile post.",
+    "Leave the comment +++ on the first profile post.",
+    "Like 10 posts in the profile, moving to the next post after each like.",
+    "Return from the profile to the feed.",
+    "Continue with the next feed post until max_feed_posts is reached."
+  ],
+  "available_actions": [
+    {
+      "action": "tap",
+      "description": "Tap relative coordinates inside the iPhone Mirroring window."
+    },
+    {
+      "action": "scroll",
+      "description": "Scroll the visible phone screen up, down, left, or right."
+    },
+    {
+      "action": "swipe",
+      "description": "Swipe between exact relative start and end coordinates."
+    },
+    {
+      "action": "type",
+      "description": "Type text into the focused field."
+    },
+    {
+      "action": "key",
+      "description": "Press a keyboard key such as return, escape, left, right, up, or down."
+    },
+    {
+      "action": "screenshot",
+      "description": "Save the current phone window screenshot."
+    },
+    {
+      "action": "passcode",
+      "description": "Enter the phone passcode from PHONE_PASSCODE."
+    }
+  ]
+}
